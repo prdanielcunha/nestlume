@@ -67,3 +67,9 @@ See:
 - `docs/INFRASTRUCTURE.md`
 - `docs/SOURCES.md`
 - `docs/WHOLE_BIBLE_SCOPE.md`
+
+## Autoridade comercial MillionsNest — leitura obrigatória
+
+Antes de modificar preços, produtos, serviços, planos, promoções, vitrine, orçamento, checkout ou atendimento comercial, leia a [norma comercial permanente do Hub](https://github.com/prdanielcunha/millionsnest/blob/main/docs/ECOSYSTEM_COMMERCIAL_CATALOG_STANDARD.md). NestLume mantém política gratuita/sem billing e arquitetura local-first. Esta norma não autoriza Blaze, trials pagos, APIs pagas, cobrança ou dependência comercial no núcleo. Uma eventual oferta comercial do software exigiria autorização e integração ao Hub; não existe migração dinâmica certificada.
+
+Não crie tabelas comerciais paralelas. Preserve contratos existentes, regras de segurança e release deste repositório; valide a fonte vigente e a paridade dos canais. Esta diretriz não autoriza novas cobranças ou mudanças de infraestrutura.
