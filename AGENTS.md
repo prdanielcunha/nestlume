@@ -1,5 +1,7 @@
 # NestLume — Agent Operational Contract
 
+Para retomar o projeto, consulte [docs/HANDOFF.md](docs/HANDOFF.md). As regras existentes continuam canônicas.
+
 ## Purpose
 NestLume is a local-first Bible reading and study PWA. Scripture is central; contextual, historical, lexical, interpretive and pastoral layers must be distinguishable and sourced.
 
